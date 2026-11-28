@@ -1,0 +1,57 @@
+# ---- Build output ----
+target/
+build/
+dist/
+out/
+*.class
+*.jar
+*.war
+!maven-wrapper.jar
+
+# ---- Node ----
+node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+.vite/
+coverage/
+*.tsbuildinfo
+
+# ---- Environment & secrets ----
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+!frontend/src/**/dummy*.key
+
+# ---- IDE / editor ----
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/*
+!.vscode/extensions.json
+!.vscode/tasks.json
+.project
+.classpath
+.settings/
+*.swp
+.DS_Store
+Thumbs.db
+
+# ---- Logs & temp ----
+*.log
+logs/
+tmp/
+temp/
+.cache/
+.pytest_cache/
+
+# ---- Testcontainers / local data ----
+.testcontainers/
+**/testcontainers.properties
+
+# ---- Backup folders ----
+.backup/
