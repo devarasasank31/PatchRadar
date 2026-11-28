@@ -5,6 +5,8 @@ import { NewAnalysisPage } from './pages/NewAnalysisPage'
 import { HistoryPage } from './pages/HistoryPage'
 import { SettingsPage } from './pages/SettingsPage'
 import { NotFoundPage } from './pages/NotFoundPage'
+import { ReportPage } from './pages/ReportPage'
+import { DependencyGraphPage } from './pages/DependencyGraphPage'
 
 /**
  * Central route table. Report, changed-file explorer and dependency graph
@@ -18,6 +20,8 @@ export function AppRoutes() {
       <Route path="/analyze" element={<NewAnalysisPage />} />
       <Route path="/history" element={<HistoryPage />} />
       <Route path="/settings" element={<SettingsPage />} />
+      <Route path="/report/:id" element={<ReportPage />} />
+      <Route path="/graph/:id" element={<DependencyGraphPage />} />
       <Route path="*" element={<NotFoundPage />} />
     </Routes>
   )
