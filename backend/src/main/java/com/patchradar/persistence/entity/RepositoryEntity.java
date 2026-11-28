@@ -17,7 +17,7 @@ import lombok.Setter;
 @Getter
 @Setter
 @NoArgsConstructor
-public class RepositoryEntity {
+public class RepositoryEntity extends BaseEntity {
 
     @Column(name = "provider", nullable = false, length = 16)
     private String provider = "github";
