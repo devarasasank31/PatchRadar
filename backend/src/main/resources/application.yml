@@ -51,12 +51,19 @@ management:
 
 logging:
   pattern:
-    console: "%d{yyyy-MM-dd HH:mm:ss.SSS} %-5level [%thread] %logger{36} - %msg%n"
+    console: "%d{yyyy-MM-dd HH:mm:ss.SSS} %-5level [%X{requestId}] [%thread] %logger{36} - %msg%n"
   level:
     root: INFO
     com.patchradar: INFO
 
 patchradar:
+  security:
+    # Optional protection for mutating endpoints (POST/PUT/PATCH/DELETE).
+    api-key: ${PATCHRADAR_API_KEY:}
+  cors:
+    allowed-origins: ${PATCHRADAR_CORS_ALLOWED_ORIGINS:http://localhost:5173,http://localhost:4173}
+  docs:
+    server-url: ${PATCHRADAR_DOCS_SERVER_URL:http://localhost:8080}
   github:
     api-base-url: ${GITHUB_API_BASE_URL:https://api.github.com}
     raw-base-url: ${GITHUB_RAW_BASE_URL:https://raw.githubusercontent.com}
